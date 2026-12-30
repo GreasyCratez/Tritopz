@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "tritopz",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": ["chorus", "vibrato", "detune", "stereo", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "chorus", "stereo"],
+  "vst3": "Fx|Modulation"
+}
